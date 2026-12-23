@@ -40,12 +40,17 @@ export default function LeftPanel(
     return (
         <div className="left-panel">
             <div className="controls">
-                <select className="sort-select" value={sort} onChange={handleSortOption}>
+                <select 
+                className="sort-select" 
+                value={sort} 
+                onChange={handleSortOption}>
+
                     <option value="default">Default</option>
                     <option value="high-low">Higher To Lower</option>
                     <option value="low-high">Lower To Higher</option>
                     <option value="a-z">A-Z</option>
                     <option value="z-a">Z-A</option>
+                    
                 </select>
 
                 <input
